@@ -1,5 +1,9 @@
-number=int(input("Введите число"))
-factorial=0
-i=0
-while(i<0):
-    pass
+number=int(input("Введите количество строк"))
+list = []
+sum = 0
+if (type(number) == int):
+    for i in range(0, number):
+        list.append(input("Введите строку"))
+    for i in list:
+        sum += i.count(" ") + 1
+print(sum)

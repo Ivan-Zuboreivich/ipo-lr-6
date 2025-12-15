@@ -1,6 +1,9 @@
-string=input("Введите строку")
-lenght = len(string)
-print(lenght)
-for i in range(0, lenght):
-    if (string[i]=):
+summ = 0
+list = ["Таможня", "Берег", "Резерв", "Эпицентр", "Развязка", "Лаборатория"]
+for i in list:
+     string = i.lower()
+     if "б" in string:
+         summ += 1
+print(summ)
+
 
